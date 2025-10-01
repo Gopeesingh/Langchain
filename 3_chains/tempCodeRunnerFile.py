@@ -1,0 +1,1 @@
+The product is terrible. It broke after just one use and the quality is very poor.
