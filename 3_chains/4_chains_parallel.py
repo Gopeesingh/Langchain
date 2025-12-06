@@ -7,7 +7,7 @@ from langchain_google_genai import ChatGoogleGenerativeAI
 
 load_dotenv()
 
-model = ChatGoogleGenerativeAI(model="gemini-1.5-flash")
+model = ChatGoogleGenerativeAI(model="gemini-2.5-flash")
 
 # Define prompt template for movie summary
 summary_template = ChatPromptTemplate.from_messages(
@@ -60,6 +60,6 @@ chain = (
 )
 
 # Run the chain
-result = chain.invoke({"movie_name": "Inception"})
+result = chain.invoke({"movie_name": "MahaBharat"})
 
 print(result)

@@ -27,6 +27,7 @@ model = ChatAnthropic(model="claude-3-opus-20240229")
 result = model.invoke(messages)
 print(f"Answer from Anthropic: {result.content}")
 
+
 # ---- Google Chat Model Example ----
 
 # https://console.cloud.google.com/gen-app-builder/engines

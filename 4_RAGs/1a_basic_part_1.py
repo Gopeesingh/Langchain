@@ -1,9 +1,9 @@
 import os
 from dotenv import load_dotenv
-from langchain.text_splitter import CharacterTextSplitter
-from langchain_community.document_loaders import TextLoader
-from langchain_chroma import Chroma
-from langchain_openai import OpenAIEmbeddings
+from langchain.text_splitter import CharacterTextSplitter # CharacterTextSplitter → splits long text into smaller chunks for embeddings.
+from langchain_community.document_loaders import TextLoader # TextLoader → loads text files into LangChain Document objects.
+from langchain_chroma import Chroma # Chroma → a vector database that stores embeddings for semantic search.
+from langchain_openai import OpenAIEmbeddings # OpenAIEmbeddings → generates vector embeddings from text using OpenAI models
 
 # Load .env file so OPENAI_API_KEY is available
 load_dotenv()

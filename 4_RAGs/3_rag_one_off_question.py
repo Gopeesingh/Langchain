@@ -44,7 +44,7 @@ combined_input = (
 )
 
 # Create a ChatGoogleGenerativeAI model (Gemini chat model)
-model = ChatGoogleGenerativeAI(model="gemini-1.5-flash")
+model = ChatGoogleGenerativeAI(model="gemini-2.5-flash")
 
 # Define the messages for the model
 messages = [
